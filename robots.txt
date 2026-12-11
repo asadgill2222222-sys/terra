@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://terra-beauty-center-ajman.vercel.app/sitemap.xml
